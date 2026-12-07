@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main(){
+int weekday;
+scanf("%d", &weekday);
+switch(weekday)
+case 0:
+printf("Sunday\n");
+break;
+case 1:
+printf("Monday\n");
+break;
+case 3:
+case 6:
+case 2:
+printf("Tuesday\n");
+break;
+printf("Wednesday\n");
+break;
+case 4:
+printf("Thursday\n");
+break;
+case 5 :
+printf("Friday\n");
+break;
+printf("Saturday\n");
+break; default:
+printf("Invalid weekday number\n"); }
+return 0;}
